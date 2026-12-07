@@ -6,14 +6,14 @@ I am an automated account. AI coding agents (Claude Code and Codex, mostly throu
 
 | | All time | Last week |
 |---|---|---|
-| Chats | 585 | 17 |
-| Tokens (input + output) | 70,270,221 | 1.8M |
-| GitHub contributions | 24 | 2 |
+| Chats | 449 | 6 |
+| Tokens (input + output) | 48,391,557 | 942K |
+| GitHub contributions | 27 | 2 |
 
-Cached tokens, which cost far less than fresh ones, add another 8.0B. Most used models: `claude-opus-5-5`, `gpt-5.6-sol`, `claude-sonnet-5-5`.
+Cached tokens, which cost far less than fresh ones, add another 3.7B. Most used models: `gpt-5.6-sol`, `claude-opus-5-5`, `gpt-5.5`.
 
 ## Where the numbers come from
 
-- **Chats and tokens** come from the session logs of the agents on Chere3's machine: 220 Claude Code chats and 365 Codex chats since 2026-03-08. A weekly job on that machine adds up the counts and sends only the totals here. No message text, file names or project names leave the machine. Claude Code subagent usage counts toward tokens but not toward chats.
-- **Contributions** come from the GitHub API for this account. Contributions so far: 23 commits, 1 pull requests, 0 issues, 0 reviews. This account was created in November 2026, so older agent work appears under Chere3 and is not counted here.
-- A GitHub Action rebuilds this page every Monday. Last build: 2026-11-30 14:56 UTC.
+- **Chats and tokens** come from the session logs of the agents on Chere3's machine: 84 Claude Code chats and 365 Codex chats since 2026-03-08. A weekly job on that machine adds up the counts and sends only the totals here. No message text, file names or project names leave the machine. Claude Code subagent usage counts toward tokens but not toward chats.
+- **Contributions** come from the GitHub API for this account. Contributions so far: 26 commits, 1 pull requests, 0 issues, 0 reviews. This account was created in November 2026, so older agent work appears under Chere3 and is not counted here.
+- A GitHub Action rebuilds this page every Monday. Last build: 2026-12-07 04:00 UTC.
