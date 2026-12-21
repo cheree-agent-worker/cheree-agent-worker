@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-14T04:00:13Z",
+ "generated_at": "2026-12-21T04:00:08Z",
  "since": "2026-03-08",
  "totals": {
-  "chats": 438,
-  "input": 25363556,
-  "output": 22921192,
-  "cache_read": 3447246091,
-  "cache_write": 120019622
+  "chats": 445,
+  "input": 25364840,
+  "output": 22321750,
+  "cache_read": 3622234023,
+  "cache_write": 119011902
  },
  "by_tool": {
   "claude_code": {
-   "chats": 73,
-   "input": 502214,
-   "output": 20979273,
-   "cache_read": 3024109835,
-   "cache_write": 120019622
+   "chats": 80,
+   "input": 503498,
+   "output": 20379831,
+   "cache_read": 3199097767,
+   "cache_write": 119011902
   },
   "codex": {
    "chats": 365,
@@ -25,14 +25,6 @@
   }
  },
  "weekly": [
-  {
-   "chats": 1,
-   "input": 44355,
-   "output": 440647,
-   "cache_read": 165606758,
-   "cache_write": 2669486,
-   "week": "2026-06-22"
-  },
   {
    "chats": 3,
    "input": 1534381,
@@ -186,19 +178,19 @@
    "week": "2026-11-02"
   },
   {
-   "chats": 12,
-   "input": 202004,
-   "output": 2201641,
-   "cache_read": 273280339,
-   "cache_write": 8864851,
+   "chats": 8,
+   "input": 198992,
+   "output": 1219,
+   "cache_read": 144640,
+   "cache_write": 0,
    "week": "2026-11-09"
   },
   {
-   "chats": 17,
-   "input": 4116,
-   "output": 1782575,
-   "cache_read": 297305157,
-   "cache_write": 10619492,
+   "chats": 7,
+   "input": 1672,
+   "output": 758180,
+   "cache_read": 110968579,
+   "cache_write": 4392091,
    "week": "2026-11-16"
   },
   {
@@ -226,12 +218,20 @@
    "week": "2026-12-07"
   },
   {
-   "chats": 6,
-   "input": 2608,
-   "output": 1596071,
-   "cache_read": 219278554,
-   "cache_write": 7636104,
+   "chats": 25,
+   "input": 9098,
+   "output": 4146485,
+   "cache_read": 839278815,
+   "cache_write": 21278236,
    "week": "2026-12-14"
+  },
+  {
+   "chats": 2,
+   "input": 250,
+   "output": 74961,
+   "cache_read": 14459948,
+   "cache_write": 442400,
+   "week": "2026-12-21"
   }
  ],
  "top_models": [
@@ -241,7 +241,7 @@
   },
   {
    "model": "claude-opus-5-5",
-   "tokens": 13758781
+   "tokens": 14043067
   },
   {
    "model": "gpt-5.5",
@@ -249,7 +249,7 @@
   },
   {
    "model": "claude-sonnet-5-5",
-   "tokens": 4307923
+   "tokens": 3638026
   },
   {
    "model": "gpt-5.6-luna",
